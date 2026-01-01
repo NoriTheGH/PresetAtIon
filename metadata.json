@@ -1,0 +1,8 @@
+{
+  "name": "PresentAtIon",
+  "description": "A multimodal AI assistant that analyzes facial expressions to provide feedback for study, presentation, and entertainment contexts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
